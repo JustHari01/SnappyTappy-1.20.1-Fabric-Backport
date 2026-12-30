@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "snappy_tappy",
+  "version": "1.0.0+1.20.1-unofficial.1",
+  "name": "Snappy Tappy (UNOFFICIAL)",
+  "description": "Give the last pressed movement direction priority.",
+  "authors": [
+    "cutebow"
+  ],
+  "contributors": [
+    "JustHari01"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "icon": "assets/snappy_tappy/icon.png",
+  "contact": {
+    "sources": "https://github.com/JustHari01/SnappyTappy-1.20.1-Fabric-Backport"
+  },
+  "entrypoints": {
+    "client": [
+      "me.cutebow.snappytappy.SnappyTappyClient"
+    ],
+    "modmenu": [
+      "me.cutebow.snappytappy.config.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.20.1",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "java": ">=17"
+  },
+  "suggests": {
+    "modmenu": "7.2.2"
+  }
+}
