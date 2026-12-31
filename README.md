@@ -16,4 +16,3 @@ Unofficial backport by JustHari01 of [Snappy Tappy by cutebow](https://modrinth.
 
 Run `gradle build` with JDK 21 and Gradle 8.14.3. Output in `build/libs` targets Java 17.
 
-AI tools assisted with porting, icon design, testing and documentation.
